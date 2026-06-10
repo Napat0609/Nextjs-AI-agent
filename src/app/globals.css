@@ -1,13 +1,47 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* Base */
+  --background: #fafafa;
+  --foreground: #000000;
+  --foreground-muted: rgba(0, 0, 0, 0.8);
+
+  /* Surfaces & neutrals */
+  --surface: #ffffff;
+  --neutral: #c4c4c4;
+
+  /* Brand blue (Figma team library) */
+  --primary: #007be5;
+  --primary-bright: #18a0fb;
+  --primary-strong: #208be8;
+  --primary-surface: #edf5fa;
+
+  /* Interactive */
+  --button: #56ccf2;
+  --button-hover: #359dd9;
+
+  /* Accent */
+  --accent: #ffeb00;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+  --color-foreground-muted: var(--foreground-muted);
+
+  --color-surface: var(--surface);
+  --color-neutral: var(--neutral);
+
+  --color-primary: var(--primary);
+  --color-primary-bright: var(--primary-bright);
+  --color-primary-strong: var(--primary-strong);
+  --color-primary-surface: var(--primary-surface);
+
+  --color-button: var(--button);
+  --color-button-hover: var(--button-hover);
+
+  --color-accent: var(--accent);
+
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 }
@@ -16,6 +50,9 @@
   :root {
     --background: #0a0a0a;
     --foreground: #ededed;
+    --foreground-muted: rgba(237, 237, 237, 0.8);
+    --surface: #171717;
+    --primary-surface: #0d2436;
   }
 }
 
