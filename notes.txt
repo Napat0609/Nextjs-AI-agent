@@ -1,0 +1,7 @@
+Nextjs Agent AI
+===============
+
+This is a sample text file for the Nextjs Agent AI project.
+
+Project: Nextjs AI Agent
+Created by: Stupy FE
